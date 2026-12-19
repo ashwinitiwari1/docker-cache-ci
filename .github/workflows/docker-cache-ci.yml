@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: setup Docker buildx
-        uses: actions/setup-buildx-action@v3
+        uses: docker/setup-buildx-action
 
       - name: build image with layer caching
         uses: docker/build-push-action@v6
