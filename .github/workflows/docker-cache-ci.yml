@@ -23,5 +23,5 @@ jobs:
           context: .
           push: false
           tags: myapp:latest
-          cache-from: type=registry,ref=ghcr.io/${{ github.repository }}: buildcache
+          cache-from: type=registry,ref=ghcr.io/${{ github.repository }}:buildcache
           cache-to: type=registry,ref=ghcr.io/${{ github.repository }}:buildcache,mode=max
